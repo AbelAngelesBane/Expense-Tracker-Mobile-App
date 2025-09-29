@@ -13,5 +13,5 @@
     "**/*.tsx",
     ".expo/types/**/*.ts",
     "expo-env.d.ts"
-  ]
+, "app/_layout.jsx", "app/index.jsx", "assets/styles/auth.styles.js", "assets/styles/create.styles.js", "assets/styles/home.styles.js", "assets/styles/home.styles.js"  ]
 }
